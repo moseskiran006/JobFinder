@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+spacy
+google-generativeai
+pydantic
+python-dotenv
+python-multipart
+cors
